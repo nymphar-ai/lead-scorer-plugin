@@ -72,9 +72,9 @@ codex plugin add lead-scorer-outreach@lead-scorer
 ```
 
 Approve `Lead Scorer Outreach`, authenticate in the browser, then start a new
-conversation so the host loads the MCP and all 30 Skills, including the
+conversation so the host loads the MCP and all 32 Skills, including the
 source-backed freelance talent sourcing workflow, engagement watch setup on
-LinkedIn, X and Reddit, and the daily engagement review.
+LinkedIn, X and Reddit, the daily engagement review, and the daily content routine that prepares posts, carousels and articles to review.
 
 ## Fallback without the plugin
 
