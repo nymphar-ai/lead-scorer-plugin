@@ -2,6 +2,12 @@
 
 Connect a Lead Scorer workspace with OAuth to research organizations already in the CRM and define how to qualify them. Nymphar.AI operates the service. Requests and results pass between Claude and the hosted Lead Scorer MCP at `https://mcp.lead-scorer.com/mcp/claude`.
 
+To install the directory edition from its public release branch in Claude Code, run:
+
+```text
+/plugin install lead-scorer-outreach --marketplace https://github.com/nymphar-ai/lead-scorer-plugin.git#claude-directory
+```
+
 | Task | Tools and effects |
 | --- | --- |
 | Find an organization | `search_companies` searches saved company records. It returns a company ID, company name, website and industry. |
