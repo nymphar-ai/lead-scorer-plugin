@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "lead-scorer-outreach",
+  "displayName": "Lead Scorer Outreach",
+  "version": "1.0.25",
+  "description": "Find workspace companies, organize company lists, and define product scoring criteria in Lead Scorer.",
+  "author": {
+    "name": "Nymphar.AI",
+    "url": "https://lead-scorer.com"
+  },
+  "homepage": "https://github.com/nymphar-ai/lead-scorer-plugin/tree/claude-directory",
+  "repository": "https://github.com/nymphar-ai/lead-scorer-plugin",
+  "privacyPolicyUrl": "https://lead-scorer.com/privacy",
+  "termsOfServiceUrl": "https://lead-scorer.com/terms",
+  "supportUrl": "https://github.com/nymphar-ai/lead-scorer-plugin/issues",
+  "license": "UNLICENSED",
+  "keywords": [
+    "company research",
+    "sales planning",
+    "CRM",
+    "scoring"
+  ]
+}
