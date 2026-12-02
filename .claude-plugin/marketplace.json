@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "lead-scorer",
+  "description": "Lead Scorer company research and scoring for Claude",
+  "owner": {
+    "name": "Nymphar.AI",
+    "email": "support@lead-scorer.com",
+    "url": "https://lead-scorer.com"
+  },
+  "plugins": [
+    {
+      "name": "lead-scorer-outreach",
+      "source": "./plugins/lead-scorer-outreach",
+      "displayName": "Lead Scorer Outreach",
+      "description": "Find workspace companies, organize company lists, and define product scoring criteria in Lead Scorer.",
+      "version": "1.0.25",
+      "author": {
+        "name": "Nymphar.AI",
+        "url": "https://lead-scorer.com"
+      },
+      "homepage": "https://github.com/nymphar-ai/lead-scorer-plugin/tree/claude-directory",
+      "repository": "https://github.com/nymphar-ai/lead-scorer-plugin",
+      "license": "UNLICENSED",
+      "keywords": [
+        "company research",
+        "sales planning",
+        "CRM",
+        "scoring"
+      ],
+      "category": "Productivity",
+      "tags": [
+        "company research",
+        "sales planning",
+        "crm",
+        "scoring"
+      ]
+    }
+  ]
+}
