@@ -151,6 +151,10 @@ claude plugin validate plugins/lead-scorer-outreach --strict
 claude plugin validate .claude-plugin/marketplace.json --strict
 ```
 
+## Claude directory release
+
+The official directory edition supports company research, company lists, products and scoring rubrics. It uses a dedicated MCP route and two skills. The [directory package](distributions/claude-directory/plugins/lead-scorer-outreach/README.md) lists its tools and data handling. See the [release procedure](submission/CLAUDE.md) to update that edition.
+
 ## OpenAI directory release
 
 The public OpenAI directory uses a separate submission ZIP built from these same
