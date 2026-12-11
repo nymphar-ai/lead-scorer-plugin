@@ -1,7 +1,7 @@
 {
   "name": "lead-scorer-outreach",
   "version": "1.0.26",
-  "description": "Use market signals for content and outreach. Research prospects, draft LinkedIn posts and follow up on sales conversations in Lead Scorer.",
+  "description": "Use market signals for content and outreach. Research prospects, draft and schedule LinkedIn posts and follow up on sales conversations in Lead Scorer.",
   "author": {
     "name": "Nymphar.AI",
     "url": "https://lead-scorer.com"
@@ -26,7 +26,7 @@
   "interface": {
     "displayName": "Lead Scorer Outreach",
     "shortDescription": "Market signals, content & CRM",
-    "longDescription": "Lead Scorer brings market monitoring, content production and sales opportunity tracking into one workspace. Connect your account to review company signals, turn a sourced brief into a LinkedIn draft, organize an editorial calendar, score prospects against your product criteria and qualify incoming replies. The full Lead Scorer workspace also tracks calls, deal values and next steps through closing. Includes 32 skills for research, content, outreach, enrichment and freelance talent sourcing. Nymphar.AI operates Lead Scorer in France. You control which workspace you connect. Some features require connected channels or existing entitlements, and enrichment may consume credits. Review recipients and messages before approving external outreach.",
+    "longDescription": "Lead Scorer brings market monitoring, content production and sales opportunity tracking into one workspace. In the full workspace you can monitor posts on LinkedIn, X and Reddit, read their comment threads and prepare replies for review. Connect your account to review company signals, turn a sourced brief into a LinkedIn draft, schedule approved posts for automatic publication on your connected LinkedIn account, score prospects against your product criteria and qualify incoming replies. The full Lead Scorer workspace also tracks calls, deal values and next steps through closing. Includes 32 skills for research, content, outreach, enrichment and freelance talent sourcing. Nymphar.AI operates Lead Scorer in France. You control which workspace you connect. Some features require connected channels or existing entitlements, and enrichment may consume credits. Review recipients and messages before approving external outreach.",
     "developerName": "Nymphar.AI",
     "category": "Productivity",
     "capabilities": [
@@ -41,7 +41,7 @@
     "logo": "./assets/logo.png",
     "defaultPrompt": [
       "Use company signals from my workspace to suggest three topics for our next LinkedIn posts.",
-      "Turn my latest editorial brief into a LinkedIn draft for review.",
+      "Show me my approved LinkedIn posts and suggest publishing times for my review.",
       "Review replies to my latest campaign and suggest the next step for interested prospects."
     ],
     "supportURL": "https://github.com/nymphar-ai/lead-scorer-plugin/issues"

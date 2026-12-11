@@ -5,8 +5,8 @@ The official public plugin for connecting Codex, ChatGPT and Claude Code to
 
 Use Lead Scorer to follow market conversations, turn what you learn into content, and track sales opportunities through closing.
 
-- **Market monitoring.** Follow relevant conversations on LinkedIn, X or Reddit and keep the sources for your team.
-- **Content.** Turn a signal into an editorial brief, draft a LinkedIn post and plan it on your content calendar.
+- **Market monitoring.** Follow posts by topic or creator on LinkedIn, X and Reddit. Read the comments already in a thread, draft a reply in your voice, and choose what to publish.
+- **Content.** Turn a signal into an editorial brief and draft a LinkedIn post. Once you approve the post and time, schedule it for automatic publication from your connected LinkedIn account.
 - **Prospecting.** Score prospects against the criteria for your product and prepare outreach for review.
 - **Sales opportunities.** Review interested replies, plan the next call or meeting, record the deal value and mark the opportunity won or lost when you decide.
 

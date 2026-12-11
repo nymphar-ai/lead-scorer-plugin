@@ -12,7 +12,7 @@
             "name": "lead-scorer-outreach",
             "source": "./plugins/lead-scorer-outreach",
             "displayName": "Lead Scorer Outreach",
-            "description": "Monitor market signals, turn them into LinkedIn drafts, qualify prospects and track sales opportunities from the next call through a won or lost deal.",
+            "description": "Monitor posts and comments on LinkedIn, X and Reddit, draft replies, schedule approved LinkedIn posts, and track sales opportunities through closing.",
             "version": "1.0.26",
             "author": {
                 "name": "Nymphar.AI",
