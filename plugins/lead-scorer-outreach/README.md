@@ -5,7 +5,8 @@ outreach Skills generated from the public Lead Scorer Skills catalog.
 
 - Codex and ChatGPT use `.codex-plugin/plugin.json` and `.mcp.json`.
 - Claude Code uses `.claude-plugin/plugin.json` and the same `.mcp.json`.
-- Both clients authenticate in the browser through Lead Scorer OAuth. A new
+- GitHub Copilot CLI uses the Agent Plugins manifests at the plugin root.
+- These clients authenticate in the browser through Lead Scorer OAuth. A new
   user can sign up during that flow; no API key or card data is copied into the
   plugin.
 - Payments always use a hosted Stripe page. Outreach never sends without an
@@ -22,7 +23,8 @@ set up reviewed outreach.`
 | :-------- | :------- | :-------- |
 | Claude manifest | `.claude-plugin/plugin.json` | Read on install |
 | Codex manifest | `.codex-plugin/plugin.json` | Read on install |
-| MCP server | `.mcp.json` | Auto-discovered at plugin root |
+| Copilot manifest | `plugin.json` | Agent Plugins 1.0 |
+| MCP server | `.mcp.json` (Claude and Codex), `mcp.json` (Copilot) | Auto-discovered at plugin root |
 | Skills | `skills/<name>/SKILL.md` | Auto-discovered at plugin root |
 
 The MCP entry is a remote Streamable HTTP server at

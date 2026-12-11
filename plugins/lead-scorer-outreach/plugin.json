@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lead-scorer-outreach",
+  "version": "1.0.24",
+  "description": "Qualify CRM contacts against product criteria and prepare outreach drafts for review using the Lead Scorer MCP server.",
+  "author": {
+    "name": "Nymphar.AI",
+    "url": "https://lead-scorer.com"
+  },
+  "homepage": "https://lead-scorer.com/mcp-server",
+  "repository": "https://github.com/nymphar-ai/lead-scorer-plugin",
+  "license": "UNLICENSED",
+  "keywords": [
+    "outreach",
+    "sales",
+    "crm",
+    "mcp",
+    "recruiting",
+    "freelance"
+  ]
+}
