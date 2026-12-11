@@ -42,6 +42,18 @@ ask:
 
 > Check my Lead Scorer onboarding status and help me set up reviewed outreach.
 
+## Install in Grok Build
+
+Install the plugin from its directory in the official NYMPHAR.AI repository:
+
+```bash
+grok plugin install 'nymphar-ai/lead-scorer-plugin#plugins/lead-scorer-outreach' --trust
+```
+
+The `--trust` flag activates the plugin. To inspect the source before trusting it,
+run the same command without that flag. Start a new Grok Build session and sign
+in to the Lead Scorer workspace you want to use when the MCP connector prompts you.
+
 ## Install the connector in Gemini CLI
 
 ```bash
