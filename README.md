@@ -51,6 +51,17 @@ gemini extensions install https://github.com/nymphar-ai/lead-scorer-plugin
 Restart Gemini CLI and run `/mcp auth lead-scorer` to sign in to your Lead
 Scorer workspace. This extension installs the hosted MCP connector.
 
+## Install the connector in Cline
+
+From Cline CLI, add the hosted server:
+
+```bash
+cline mcp install lead-scorer https://mcp.lead-scorer.com/mcp --transport streamable-http --yes
+```
+
+Open the Lead Scorer sign-in when Cline asks to authorize the connection.
+The server uses your own workspace.
+
 ## Install the connector in Kiro
 
 [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=lead-scorer&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.lead-scorer.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
