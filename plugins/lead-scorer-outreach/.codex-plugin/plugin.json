@@ -1,6 +1,6 @@
 {
   "name": "lead-scorer-outreach",
-  "version": "1.0.24",
+  "version": "1.0.26",
   "description": "Manage Lead Scorer CRM data, research prospects, score leads, and prepare outreach drafts for human review.",
   "author": {
     "name": "Nymphar.AI",
@@ -33,7 +33,7 @@
     "websiteURL": "https://lead-scorer.com",
     "privacyPolicyURL": "https://lead-scorer.com/privacy",
     "termsOfServiceURL": "https://lead-scorer.com/terms",
-    "brandColor": "#6D5EF7",
+    "brandColor": "#1D2B4B",
     "composerIcon": "./assets/logo.png",
     "logo": "./assets/logo.png",
     "defaultPrompt": [

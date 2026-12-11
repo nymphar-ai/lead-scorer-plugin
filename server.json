@@ -8,7 +8,19 @@
     "source": "github"
   },
   "websiteUrl": "https://lead-scorer.com/mcp-server",
-  "version": "1.0.24",
+  "version": "1.0.26",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/nymphar-ai/lead-scorer-plugin/main/plugins/lead-scorer-outreach/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://lead-scorer.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",

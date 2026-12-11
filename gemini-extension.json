@@ -1,6 +1,6 @@
 {
   "name": "lead-scorer-outreach",
-  "version": "1.0.24",
+  "version": "1.0.26",
   "description": "Research and qualify B2B leads and prepare outreach drafts in your Lead Scorer workspace.",
   "mcpServers": {
     "lead-scorer": {
