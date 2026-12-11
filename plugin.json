@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "lead-scorer",
+  "displayName": "Lead Scorer Outreach",
+  "version": "1.0.26",
+  "description": "Give your AI agent one workspace for customer acquisition. Monitor market signals, create content, run outbound, and follow sales opportunities through closing.",
+  "author": {
+    "name": "Nymphar.AI",
+    "url": "https://lead-scorer.com"
+  },
+  "homepage": "https://lead-scorer.com/mcp-server",
+  "repository": "https://github.com/nymphar-ai/lead-scorer-plugin",
+  "license": "UNLICENSED",
+  "keywords": [
+    "outreach",
+    "sales",
+    "crm",
+    "mcp",
+    "recruiting",
+    "freelance",
+    "market-monitoring",
+    "content-marketing",
+    "sales-pipeline"
+  ],
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Which discussions from my engagement watches could become a LinkedIn post or a sales conversation?",
+    "Draft a LinkedIn post about a recurring question and suggest a time for my approval.",
+    "Show me qualified opportunities with an overdue next step and draft a follow-up for each."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "crm": {
+      "serverUrl": "https://mcp.lead-scorer.com/mcp"
+    }
+  }
+}
