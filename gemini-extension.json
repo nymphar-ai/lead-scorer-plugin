@@ -1,7 +1,7 @@
 {
   "name": "lead-scorer-outreach",
   "version": "1.0.26",
-  "description": "Research and qualify B2B leads and prepare outreach drafts in your Lead Scorer workspace.",
+  "description": "Monitor market signals, turn them into LinkedIn drafts, qualify prospects and track sales opportunities from the next call through a won or lost deal.",
   "mcpServers": {
     "lead-scorer": {
       "httpUrl": "https://mcp.lead-scorer.com/mcp",

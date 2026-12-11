@@ -1,7 +1,7 @@
 # Lead Scorer Outreach plugin
 
 This universal package connects the hosted Lead Scorer MCP and installs the
-outreach Skills generated from the public Lead Scorer Skills catalog.
+32 skills for market research, editorial content and prospecting. In the full connector, you can follow conversations on LinkedIn, X and Reddit, draft a post from a market signal, and track sales opportunities from the next call through closing.
 
 - Codex and ChatGPT use `.codex-plugin/plugin.json` and `.mcp.json`.
 - Claude Code uses `.claude-plugin/plugin.json` and the same `.mcp.json`.
@@ -13,8 +13,7 @@ outreach Skills generated from the public Lead Scorer Skills catalog.
 - Email campaigns inherit the signature configured on their sender account;
   campaign preflight blocks automatic appending when no effective signature exists.
 
-After installation, ask: `Check my Lead Scorer onboarding status and help me
-set up reviewed outreach.`
+After installation, try asking “Which opportunities have an overdue next step?” or “Use one of my editorial briefs to draft a LinkedIn post for review.”
 
 ## What the plugin ships
 
