@@ -42,6 +42,22 @@ ask:
 
 > Check my Lead Scorer onboarding status and help me set up reviewed outreach.
 
+## Install the connector in Gemini CLI
+
+```bash
+gemini extensions install https://github.com/nymphar-ai/lead-scorer-plugin
+```
+
+Restart Gemini CLI and run `/mcp auth lead-scorer` to sign in to your Lead
+Scorer workspace. This extension installs the hosted MCP connector.
+
+## Install the connector in Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=lead-scorer&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.lead-scorer.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+Open the link in Kiro and sign in to your Lead Scorer workspace when prompted.
+The configuration leaves tool auto-approval empty.
+
 ## Fallback: connect only the MCP
 
 Claude Code:
@@ -168,6 +184,7 @@ not constitute publication in the OpenAI directory.
 
 - [MCP documentation](https://lead-scorer.com/mcp-server)
 - [Skills library](https://lead-scorer.com/skills)
+- [Plugin support](SUPPORT.md)
 - [Privacy policy](https://lead-scorer.com/privacy)
 - [Terms of service](https://lead-scorer.com/terms)
 
