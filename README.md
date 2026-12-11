@@ -1,16 +1,17 @@
 # Lead Scorer Outreach for Google Antigravity
 
-Give your AI agent one workspace for customer acquisition.
+Run marketing and sales from the AI agent you already use.
 
-A comment on LinkedIn can be both a question worth answering in your next post and a buying signal worth following up. Lead Scorer lets your agent use that context for both. One MCP connection brings market monitoring, inbound content, outbound prospecting, and the sales pipeline into the same workspace.
+Lead Scorer connects market research, content, outreach, and your sales pipeline through MCP. Your agent can use what you know about your market and your accounts to decide what to publish, who to approach, and which deals need attention. Inbound and outbound work from the same customer history.
 
-## Try a workflow
+## Work with your agent
 
-Ask your agent:
+- **Understand the market.** Review topics, posts and comments from your engagement watches, and find the questions buyers keep asking.
+- **Create demand.** Turn market research into an editorial brief, draft content, and schedule approved posts for your connected LinkedIn account.
+- **Start conversations.** Qualify prospects against your product criteria and prepare personalized outreach using the account's context.
+- **Follow opportunities.** Review deal stages and upcoming meetings, identify overdue next steps, and prepare the next follow-up.
 
-> Look at the posts and comments in my engagement watches this week. Find a question buyers keep asking. Draft a LinkedIn post that answers it. If anyone who asked is already in my CRM, show me their company, our last interaction, and a suggested next step.
-
-Review the post and the proposed contacts separately. If you like the post, choose a publication time and confirm it for your connected LinkedIn account. If a conversation becomes an opportunity, keep its stage, value, next meeting, and follow-up in Lead Scorer.
+Ask your agent about one market segment, then carry that context from research into a campaign or a pipeline review. You can start at any point in the workflow.
 
 ## Install
 

@@ -3,7 +3,7 @@
   "name": "lead-scorer",
   "displayName": "Lead Scorer Outreach",
   "version": "1.0.26",
-  "description": "Give your AI agent one workspace for customer acquisition. Monitor market signals, create content, run outbound, and follow sales opportunities through closing.",
+  "description": "Run marketing and sales from the AI agent you already use. Connect market research, content, outreach, and your pipeline through MCP.",
   "author": {
     "name": "Nymphar.AI",
     "url": "https://lead-scorer.com"
@@ -24,8 +24,8 @@
   ],
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "Which discussions from my engagement watches could become a LinkedIn post or a sales conversation?",
-    "Draft a LinkedIn post about a recurring question and suggest a time for my approval.",
-    "Show me qualified opportunities with an overdue next step and draft a follow-up for each."
+    "Review my market signals and identify themes worth covering in our next campaign.",
+    "Find accounts that match our offer and draft outreach based on what we already know about them.",
+    "Review our sales pipeline and suggest a next step for each opportunity that needs attention."
   ]
 }
