@@ -3,10 +3,19 @@
 The official public plugin for connecting Codex, ChatGPT and Claude Code to
 [Lead Scorer](https://lead-scorer.com).
 
+Use Lead Scorer to follow market conversations, turn what you learn into content, and track sales opportunities through closing.
+
+- **Market monitoring.** Follow posts by topic or creator on LinkedIn, X and Reddit. Read the comments already in a thread, draft a reply in your voice, and choose what to publish.
+- **Content.** Turn a signal into an editorial brief and draft a LinkedIn post. Once you approve the post and time, schedule it for automatic publication from your connected LinkedIn account.
+- **Prospecting.** Score prospects against the criteria for your product and prepare outreach for review.
+- **Sales opportunities.** Review interested replies, plan the next call or meeting, record the deal value and mark the opportunity won or lost when you decide.
+
+These examples use the full hosted connector. The [Claude Directory edition](distributions/claude-directory) focuses on company shortlists and product scoring criteria.
+
 One installation provides:
 
 - the hosted OAuth MCP at `https://mcp.lead-scorer.com/mcp`;
-- 32 reviewed Skills for sourcing, scoring, enrichment, outreach and content;
+- 32 skills for research, content planning, prospecting, enrichment and outreach;
 - source-backed company website summaries and product/ICP-specific AI analysis;
 - agent-native account onboarding, Pro subscription and credit top-ups;
 - secure hosted email and LinkedIn connection flows;
@@ -25,7 +34,7 @@ claude plugin install lead-scorer-outreach@lead-scorer
 
 Run `/reload-plugins` or start a new Claude Code session, then ask:
 
-> Check my Lead Scorer onboarding status and help me set up reviewed outreach.
+> Show me which sales opportunities need a next step and when I last followed up.
 
 Claude opens the Lead Scorer OAuth flow in the browser. A new user can create
 an account there before granting MCP access.
@@ -40,7 +49,7 @@ codex plugin add lead-scorer-outreach@lead-scorer
 Approve the plugin and browser authentication, then start a new Codex task and
 ask:
 
-> Check my Lead Scorer onboarding status and help me set up reviewed outreach.
+> Turn one of this week’s market signals into a sourced LinkedIn draft for review.
 
 ## Install the connector in Gemini CLI
 

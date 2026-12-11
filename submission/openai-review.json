@@ -55,11 +55,11 @@
     }
   },
   "publication": {
-    "release_notes": "Resubmission after the 20 October review: publisher identified as Nymphar.AI, the operator named in the public Terms and Privacy Policy; corrected explicit MCP safety annotations for writes, overwrites, provider calls and invitations. Includes the current 32 skills. Existing entitlements only; no digital-service commerce.",
+    "release_notes": "Resubmission after the 20 October review: publisher identified as Nymphar.AI, the operator named in the public Terms and Privacy Policy; corrected explicit MCP safety annotations for writes, overwrites, provider calls and invitations. Includes the current 32 skills. Existing entitlements only; no digital-service commerce. Updated the publisher logo and listing to describe market monitoring, editorial content and sales follow-up.",
     "translations": {
       "fr-FR": {
-        "subtitle": "Prospection et brouillons",
-        "description": "Lead Scorer est développé et exploité par Nymphar.AI, France. Connectez votre compte Lead Scorer pour organiser vos listes CRM, enregistrer des recherches sourcées, appliquer vos critères de qualification et préparer des messages personnalisés. Comprend des guides de prospection, sourcing de freelances, enrichissement, hygiène CRM et planification éditoriale. Le plugin accède uniquement aux données autorisées de votre compte. L’enrichissement peut consommer des crédits existants. Certaines fonctions nécessitent des canaux connectés ou des droits déjà actifs. Vérifiez les sources, scores, destinataires et messages avant utilisation. Les envois externes nécessitent une revue et une approbation humaines."
+        "subtitle": "Veille, contenu et suivi CRM",
+        "description": "Lead Scorer réunit la veille de marché, la production de contenu et le suivi des opportunités commerciales. Dans l’espace complet, vos veilles suivent les publications sur LinkedIn, X et Reddit. Vous pouvez lire les commentaires et préparer des réponses. Connectez votre compte pour repérer les signaux d’une entreprise, transformer un brief sourcé en brouillon LinkedIn, programmer la publication automatique des posts validés sur votre compte LinkedIn connecté, qualifier des prospects et traiter les réponses à vos campagnes. Dans l’espace Lead Scorer complet, vous pouvez suivre le prochain rendez-vous, le montant de l’affaire et son issue. Les 32 compétences couvrent notamment la recherche, la création de contenu, la prospection et le sourcing de freelances. Nymphar.AI exploite Lead Scorer en France. L’enrichissement peut consommer des crédits existants. Certaines fonctions nécessitent des canaux connectés ou des droits actifs. Vous vérifiez les destinataires et approuvez les messages avant tout envoi."
       }
     }
   }
