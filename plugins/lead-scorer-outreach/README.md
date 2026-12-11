@@ -75,6 +75,12 @@ conversation so the host loads the MCP and all 32 Skills, including the
 source-backed freelance talent sourcing workflow, engagement watch setup on
 LinkedIn, X and Reddit, the daily engagement review, and the daily content routine that prepares posts, carousels and articles to review.
 
+## Hermes Agent
+
+Hermes Agent loads the 32 skills from this package and connects to the Lead Scorer MCP over HTTPS. Once the plugin is installed and enabled, run `hermes mcp login lead-scorer` in an interactive terminal. Hermes opens the Lead Scorer consent screen and manages the OAuth tokens. [Connect the hosted server directly](../../README.md#use-lead-scorer-in-hermes-agent).
+
+The plugin contains instructions and a remote server declaration. When you use an MCP tool, its inputs go to your connected Lead Scorer workspace. Tools can read and change CRM records, prepare comments, schedule approved posts for publication from a connected LinkedIn account, or use credits for enrichment. The package marks the server untrusted so Hermes requests approval for tools the server declares as writes. You can start by asking to view your editorial calendar.
+
 ## Fallback without the plugin
 
 Claude Code can connect the MCP without installing the Skills:

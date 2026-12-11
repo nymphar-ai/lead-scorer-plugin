@@ -51,6 +51,18 @@ ask:
 
 > Turn one of this week’s market signals into a sourced LinkedIn draft for review.
 
+## Use Lead Scorer in Hermes Agent
+
+Connect the hosted MCP with Hermes's built-in OAuth support:
+
+```bash
+hermes mcp add lead-scorer --url https://mcp.lead-scorer.com/mcp --auth oauth
+```
+
+Sign in to your Lead Scorer workspace when prompted. Open a new Hermes session and ask which approved LinkedIn posts are ready to schedule.
+
+The repository also contains a portable Hermes plugin with all 32 skills. Hermes v1.0.2 validates this package and requires a maintainer review of an existing skill instruction before its default installer accepts it. The [plugin guide](plugins/lead-scorer-outreach/README.md#hermes-agent) describes its permissions and login.
+
 ## Install the connector in Gemini CLI
 
 ```bash
