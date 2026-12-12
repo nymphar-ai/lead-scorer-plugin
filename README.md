@@ -114,6 +114,19 @@ The fallback connects the tools but does not install the reviewed Skills.
 - A separate explicit approval is required before each checkout or channel connection.
 - Campaigns remain drafts until a human reviews and activates them.
 
+## Ryu Marketplace package
+
+The Ryu package includes the same 32 skills and uses Ryu's native OAuth flow to connect to Lead Scorer. Login and consent take place on Lead Scorer's hosted pages.
+
+From the repository root, validate and build the package with Ryu CLI. Use the version in `ryu.package.json` in the archive filename.
+
+```bash
+ryu-cli package validate plugins/lead-scorer-outreach
+ryu-cli package pack plugins/lead-scorer-outreach io.github.nymphar-ai.lead-scorer-outreach-1.0.26.ryupack
+```
+
+For publication, attach the archive to an immutable GitHub release for the source commit. Follow [Ryu's publish-from-GitHub workflow](https://docs.ryuhq.com/docs/extend/develop/extensions/marketplace) with the `plugins/lead-scorer-outreach` package folder.
+
 ## Repository layout
 
 ```text
@@ -123,18 +136,20 @@ plugins/lead-scorer-outreach/
   .codex-plugin/plugin.json               Codex manifest
   .claude-plugin/plugin.json              Claude manifest
   .mcp.json                               Hosted MCP configuration
+  manifest.json                           Native Ryu plugin manifest
+  ryu.package.json                        Ryu portable package manifest
   assets/                                 Marketplace branding
   skills/                                 32 reviewed Lead Scorer Skills
 ```
 
 ## Updating
 
-Plugin releases use semantic versions in both manifests and in the Claude
-marketplace entry. The MCP remains hosted by Lead Scorer, so server-side tool
+Plugin releases use the same semantic version in the plugin manifests,
+the Ryu package manifest, and the Claude marketplace entry. The MCP remains hosted by Lead Scorer, so server-side tool
 fixes do not require republishing credentials or changing user configuration.
 
 Every change under `plugins/lead-scorer-outreach/skills/` requires a version
-increase in all three version fields, including changes to supporting files.
+increase across those version fields, including changes to supporting files.
 CI compares pull requests with their base commit and main pushes with their
 previous commit. It rejects skill changes without a strictly newer version.
 Publishing a Git tag alone does not update clients following `main`; merge the

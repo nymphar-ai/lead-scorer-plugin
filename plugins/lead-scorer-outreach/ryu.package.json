@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.nymphar-ai.lead-scorer-outreach",
+  "name": "Lead Scorer Outreach",
+  "version": "1.0.26",
+  "kind": "plugin",
+  "artifacts": [
+    ".claude-plugin/plugin.json",
+    ".codex-plugin/plugin.json",
+    ".mcp.json",
+    "README.md",
+    "assets/logo.png",
+    "assets/logo.svg",
+    "manifest.json",
+    "mcp.json",
+    "plugin.json",
+    "skills/README.md",
+    "skills/ai-authored-campaign/SKILL.md",
+    "skills/briefs-to-linkedin-posts/SKILL.md",
+    "skills/campaign-performance-review/SKILL.md",
+    "skills/cold-email-first-touch/SKILL.md",
+    "skills/cold-email-french/SKILL.md",
+    "skills/contact-discovery/SKILL.md",
+    "skills/content-routine-run/SKILL.md",
+    "skills/content-routine-setup/SKILL.md",
+    "skills/crm-hygiene-audit/SKILL.md",
+    "skills/daily-topic-briefs/SKILL.md",
+    "skills/daily-vertical-prospecting/SKILL.md",
+    "skills/deliverability-preflight/SKILL.md",
+    "skills/editorial-calendar/SKILL.md",
+    "skills/engagement-watch-setup/SKILL.md",
+    "skills/follow-up-sequence/SKILL.md",
+    "skills/freelance-talent-sourcing/SKILL.md",
+    "skills/icp-offer-context/SKILL.md",
+    "skills/icp-scoring-rubric/SKILL.md",
+    "skills/lead-enrichment-pipeline/SKILL.md",
+    "skills/linkedin-connection-requests/SKILL.md",
+    "skills/linkedin-engagement-review/SKILL.md",
+    "skills/linkedin-post-accept-followup/SKILL.md",
+    "skills/linkedin-post-sourcing/SKILL.md",
+    "skills/outreach-qa-audit/SKILL.md",
+    "skills/podcast-transcripts-to-posts/SKILL.md",
+    "skills/reddit-post-sourcing/SKILL.md",
+    "skills/reply-triage/SKILL.md",
+    "skills/sales-navigator-lookalikes/SKILL.md",
+    "skills/signal-audiences/SKILL.md",
+    "skills/signal-research-dossier/SKILL.md",
+    "skills/stop-scroll-visuals/SKILL.md",
+    "skills/x-post-sourcing/SKILL.md"
+  ],
+  "targets": [
+    "desktop"
+  ],
+  "scopes": [
+    "desktop",
+    "node"
+  ],
+  "requires": {
+    "ryu": ">=0.5.2"
+  },
+  "capabilities": [
+    "mcp",
+    "skills"
+  ],
+  "security": {
+    "containsSecrets": false,
+    "privateContent": false,
+    "permissions": [
+      "mcp:server",
+      "identity.read"
+    ],
+    "redacted": false
+  },
+  "allowRemix": false
+}

@@ -39,6 +39,8 @@ def main() -> int:
         "mcp": PLUGIN / ".mcp.json",
         "portable_manifest": PLUGIN / "plugin.json",
         "portable_mcp": PLUGIN / "mcp.json",
+        "ryu_manifest": PLUGIN / "manifest.json",
+        "ryu_package": PLUGIN / "ryu.package.json",
     }
 
     try:
@@ -53,9 +55,11 @@ def main() -> int:
         payloads["portable_manifest"].get("version"),
         payloads["claude_manifest"].get("version"),
         payloads["claude_marketplace"]["plugins"][0].get("version"),
+        payloads["ryu_manifest"].get("version"),
+        payloads["ryu_package"].get("version"),
     }
     if len(versions) != 1 or not isinstance(codex_version, str) or not SEMVER.fullmatch(codex_version):
-        errors.append("Portable, Codex, Claude, and marketplace versions must use the same strict semver")
+        errors.append("Portable, Codex, Claude, Ryu, and marketplace versions must use the same strict semver")
 
     expected_source = "./plugins/lead-scorer-outreach"
     codex_source = payloads["codex_marketplace"]["plugins"][0]["source"].get("path")
@@ -69,6 +73,7 @@ def main() -> int:
         payloads["portable_manifest"].get("repository"),
         payloads["claude_manifest"].get("repository"),
         payloads["claude_marketplace"]["plugins"][0].get("repository"),
+        payloads["ryu_manifest"].get("repository"),
     }
     if repository_values != {expected_repository}:
         errors.append(f"all published metadata must reference {expected_repository}")
@@ -90,7 +95,32 @@ def main() -> int:
     if oauth.get("scopes") != "leads:read offline_access":
         errors.append("the plugin must request leads:read and offline_access OAuth scopes")
 
+    ryu_manifest = payloads["ryu_manifest"]
+    ryu_package = payloads["ryu_package"]
+    ryu_servers = {
+        "lead-scorer": {
+            "type": "streamable-http",
+            "url": mcp.get("url"),
+            "auth": {"type": "oauth"},
+        }
+    }
+    if ryu_manifest.get("mcp_servers") != ryu_servers:
+        errors.append("the Ryu plugin must use the same hosted Lead Scorer MCP with native OAuth")
+    if (
+        ryu_manifest.get("license") != payloads["portable_manifest"].get("license")
+        or ryu_package.get("allowRemix") is not False
+    ):
+        errors.append("the Ryu package must preserve the plugin license and disable remixing")
+
     skill_files = sorted((PLUGIN / "skills").glob("*/SKILL.md"))
+    skill_artifacts = {path.relative_to(PLUGIN).as_posix() for path in skill_files}
+    ryu_artifacts = ryu_package.get("artifacts")
+    if (
+        not isinstance(ryu_artifacts, list)
+        or not all(isinstance(artifact, str) for artifact in ryu_artifacts)
+        or not skill_artifacts.issubset(ryu_artifacts)
+    ):
+        errors.append("the Ryu package must list every bundled Skill as an artifact")
     if len(skill_files) != 32:
         errors.append(f"expected 32 Skills, found {len(skill_files)}")
     for path in skill_files:
