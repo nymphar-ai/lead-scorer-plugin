@@ -217,6 +217,7 @@ not constitute publication in the OpenAI directory.
 - [MCP documentation](https://lead-scorer.com/mcp-server)
 - [Skills library](https://lead-scorer.com/skills)
 - [Plugin support](SUPPORT.md)
+- [Repository rights notice](LICENSE)
 - [Privacy policy](https://lead-scorer.com/privacy)
 - [Terms of service](https://lead-scorer.com/terms)
 
