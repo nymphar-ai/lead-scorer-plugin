@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lead-scorer-outreach",
+  "version": "1.0.27",
+  "description": "Monitor posts and comments on LinkedIn, X and Reddit, draft replies, schedule approved LinkedIn posts, and track sales opportunities through closing.",
+  "author": {
+    "name": "Nymphar.AI",
+    "url": "https://lead-scorer.com"
+  },
+  "homepage": "https://lead-scorer.com/mcp-server",
+  "repository": "https://github.com/nymphar-ai/lead-scorer-plugin",
+  "license": "UNLICENSED",
+  "keywords": [
+    "outreach",
+    "sales",
+    "crm",
+    "mcp",
+    "recruiting",
+    "freelance",
+    "market-monitoring",
+    "content-marketing",
+    "sales-pipeline"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "lead-scorer": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}

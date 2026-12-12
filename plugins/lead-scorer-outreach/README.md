@@ -1,7 +1,7 @@
 # Lead Scorer Outreach plugin
 
 This universal package connects the hosted Lead Scorer MCP and installs the
-outreach Skills generated from the public Lead Scorer Skills catalog.
+32 skills for market research, editorial content and prospecting. In the full connector, you can monitor posts and comments on LinkedIn, X and Reddit, prepare replies for review, schedule approved posts for automatic LinkedIn publication, and track sales opportunities from the next call through closing.
 
 - Codex and ChatGPT use `.codex-plugin/plugin.json` and `.mcp.json`.
 - Claude Code uses `.claude-plugin/plugin.json` and the same `.mcp.json`.
@@ -13,8 +13,7 @@ outreach Skills generated from the public Lead Scorer Skills catalog.
 - Email campaigns inherit the signature configured on their sender account;
   campaign preflight blocks automatic appending when no effective signature exists.
 
-After installation, ask: `Check my Lead Scorer onboarding status and help me
-set up reviewed outreach.`
+After installation, try asking “Which opportunities have an overdue next step?” or “Use one of my editorial briefs to draft a LinkedIn post for review.”
 
 ## What the plugin ships
 
@@ -75,6 +74,12 @@ Approve `Lead Scorer Outreach`, authenticate in the browser, then start a new
 conversation so the host loads the MCP and all 32 Skills, including the
 source-backed freelance talent sourcing workflow, engagement watch setup on
 LinkedIn, X and Reddit, the daily engagement review, and the daily content routine that prepares posts, carousels and articles to review.
+
+## Hermes Agent
+
+Hermes Agent loads the 32 skills from this package and connects to the Lead Scorer MCP over HTTPS. Once the plugin is installed and enabled, run `hermes mcp login lead-scorer` in an interactive terminal. Hermes opens the Lead Scorer consent screen and manages the OAuth tokens. [Connect the hosted server directly](../../README.md#use-lead-scorer-in-hermes-agent).
+
+The plugin contains instructions and a remote server declaration. When you use an MCP tool, its inputs go to your connected Lead Scorer workspace. Tools can read and change CRM records, prepare comments, schedule approved posts for publication from a connected LinkedIn account, or use credits for enrichment. The package marks the server untrusted so Hermes requests approval for tools the server declares as writes. You can start by asking to view your editorial calendar.
 
 ## Fallback without the plugin
 

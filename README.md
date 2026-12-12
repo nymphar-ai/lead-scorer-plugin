@@ -3,10 +3,19 @@
 The official public plugin for connecting Codex, ChatGPT and Claude Code to
 [Lead Scorer](https://lead-scorer.com).
 
+Use Lead Scorer to follow market conversations, turn what you learn into content, and track sales opportunities through closing.
+
+- **Market monitoring.** Follow posts by topic or creator on LinkedIn, X and Reddit. Read the comments already in a thread, draft a reply in your voice, and choose what to publish.
+- **Content.** Turn a signal into an editorial brief and draft a LinkedIn post. Once you approve the post and time, schedule it for automatic publication from your connected LinkedIn account.
+- **Prospecting.** Score prospects against the criteria for your product and prepare outreach for review.
+- **Sales opportunities.** Review interested replies, plan the next call or meeting, record the deal value and mark the opportunity won or lost when you decide.
+
+These examples use the full hosted connector. The [Claude Directory edition](distributions/claude-directory) focuses on company shortlists and product scoring criteria.
+
 One installation provides:
 
 - the hosted OAuth MCP at `https://mcp.lead-scorer.com/mcp`;
-- 32 reviewed Skills for sourcing, scoring, enrichment, outreach and content;
+- 32 skills for research, content planning, prospecting, enrichment and outreach;
 - source-backed company website summaries and product/ICP-specific AI analysis;
 - agent-native account onboarding, Pro subscription and credit top-ups;
 - secure hosted email and LinkedIn connection flows;
@@ -25,7 +34,7 @@ claude plugin install lead-scorer-outreach@lead-scorer
 
 Run `/reload-plugins` or start a new Claude Code session, then ask:
 
-> Check my Lead Scorer onboarding status and help me set up reviewed outreach.
+> Show me which sales opportunities need a next step and when I last followed up.
 
 Claude opens the Lead Scorer OAuth flow in the browser. A new user can create
 an account there before granting MCP access.
@@ -40,7 +49,19 @@ codex plugin add lead-scorer-outreach@lead-scorer
 Approve the plugin and browser authentication, then start a new Codex task and
 ask:
 
-> Check my Lead Scorer onboarding status and help me set up reviewed outreach.
+> Turn one of this week’s market signals into a sourced LinkedIn draft for review.
+
+## Use Lead Scorer in Hermes Agent
+
+Connect the hosted MCP with Hermes's built-in OAuth support:
+
+```bash
+hermes mcp add lead-scorer --url https://mcp.lead-scorer.com/mcp --auth oauth
+```
+
+Sign in to your Lead Scorer workspace when prompted. Open a new Hermes session and ask which approved LinkedIn posts are ready to schedule.
+
+The repository also contains a portable Hermes plugin with all 32 skills. Hermes v1.0.2 validates this package and requires a maintainer review of an existing skill instruction before its default installer accepts it. The [plugin guide](plugins/lead-scorer-outreach/README.md#hermes-agent) describes its permissions and login.
 
 ## Install the connector in Gemini CLI
 
@@ -108,12 +129,13 @@ plugins/lead-scorer-outreach/
 
 ## Updating
 
-Plugin releases use semantic versions in both manifests and in the Claude
-marketplace entry. The MCP remains hosted by Lead Scorer, so server-side tool
-fixes do not require republishing credentials or changing user configuration.
+Plugin releases use the same semantic version in the Claude, Codex and portable
+manifests and in the Claude marketplace entry. The MCP remains hosted by Lead
+Scorer, so server-side tool fixes do not require republishing credentials or
+changing user configuration.
 
 Every change under `plugins/lead-scorer-outreach/skills/` requires a version
-increase in all three version fields, including changes to supporting files.
+increase in all four version fields, including changes to supporting files.
 CI compares pull requests with their base commit and main pushes with their
 previous commit. It rejects skill changes without a strictly newer version.
 Publishing a Git tag alone does not update clients following `main`; merge the

@@ -33,7 +33,7 @@ def validate(root: Path, base: str) -> None:
     if version(current) <= version(previous):
         raise ValueError(
             f"Skills changed but version {current} is not newer than {previous}. "
-            "Bump both plugin manifests and the Claude marketplace version."
+            "Bump the Claude, Codex and portable manifests and the Claude marketplace version."
         )
 
 
