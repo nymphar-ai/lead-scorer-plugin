@@ -129,12 +129,13 @@ plugins/lead-scorer-outreach/
 
 ## Updating
 
-Plugin releases use semantic versions in both manifests and in the Claude
-marketplace entry. The MCP remains hosted by Lead Scorer, so server-side tool
-fixes do not require republishing credentials or changing user configuration.
+Plugin releases use the same semantic version in the Claude, Codex and portable
+manifests and in the Claude marketplace entry. The MCP remains hosted by Lead
+Scorer, so server-side tool fixes do not require republishing credentials or
+changing user configuration.
 
 Every change under `plugins/lead-scorer-outreach/skills/` requires a version
-increase in all three version fields, including changes to supporting files.
+increase in all four version fields, including changes to supporting files.
 CI compares pull requests with their base commit and main pushes with their
 previous commit. It rejects skill changes without a strictly newer version.
 Publishing a Git tag alone does not update clients following `main`; merge the
