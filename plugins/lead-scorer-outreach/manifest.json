@@ -1,0 +1,40 @@
+{
+  "id": "io.github.nymphar-ai.lead-scorer-outreach",
+  "name": "Lead Scorer Outreach",
+  "version": "1.0.26",
+  "description": "Monitor posts and comments on LinkedIn, X and Reddit, draft replies, schedule approved LinkedIn posts, and track sales opportunities through closing.",
+  "author": {
+    "name": "Nymphar.AI",
+    "url": "https://lead-scorer.com"
+  },
+  "homepage": "https://lead-scorer.com/mcp-server",
+  "repository": "https://github.com/nymphar-ai/lead-scorer-plugin",
+  "license": "UNLICENSED",
+  "keywords": [
+    "outreach",
+    "sales",
+    "crm",
+    "mcp",
+    "recruiting",
+    "freelance",
+    "market-monitoring",
+    "content-marketing",
+    "sales-pipeline"
+  ],
+  "privacyPolicyUrl": "https://lead-scorer.com/privacy",
+  "termsOfServiceUrl": "https://lead-scorer.com/terms",
+  "runnables": [],
+  "permission_grants": [
+    "mcp:server",
+    "identity.read"
+  ],
+  "mcp_servers": {
+    "lead-scorer": {
+      "type": "streamable-http",
+      "url": "https://mcp.lead-scorer.com/mcp",
+      "auth": {
+        "type": "oauth"
+      }
+    }
+  }
+}
