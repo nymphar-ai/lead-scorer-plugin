@@ -25,6 +25,9 @@ One installation provides:
 The repository contains no API key, OAuth token, Stripe Price ID, card data or
 third-party channel credential.
 
+See [MCP authentication](AUTH.md) for workspace consent, OAuth discovery and the
+API key fallback.
+
 ## Install in Claude Code
 
 ```bash
