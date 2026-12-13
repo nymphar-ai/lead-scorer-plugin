@@ -36,9 +36,9 @@ def main() -> int:
         "claude_marketplace": ROOT / ".claude-plugin" / "marketplace.json",
         "codex_manifest": PLUGIN / ".codex-plugin" / "plugin.json",
         "claude_manifest": PLUGIN / ".claude-plugin" / "plugin.json",
-        "agent_manifest": PLUGIN / "plugin.json",
-        "agent_mcp": PLUGIN / "mcp.json",
         "mcp": PLUGIN / ".mcp.json",
+        "portable_manifest": PLUGIN / "plugin.json",
+        "portable_mcp": PLUGIN / "mcp.json",
     }
 
     try:
@@ -50,12 +50,12 @@ def main() -> int:
     codex_version = payloads["codex_manifest"].get("version")
     versions = {
         codex_version,
-        payloads["agent_manifest"].get("version"),
+        payloads["portable_manifest"].get("version"),
         payloads["claude_manifest"].get("version"),
         payloads["claude_marketplace"]["plugins"][0].get("version"),
     }
     if len(versions) != 1 or not isinstance(codex_version, str) or not SEMVER.fullmatch(codex_version):
-        errors.append("Plugin manifests and marketplace entries must use the same strict semver")
+        errors.append("Portable, Codex, Claude, and marketplace versions must use the same strict semver")
 
     expected_source = "./plugins/lead-scorer-outreach"
     codex_source = payloads["codex_marketplace"]["plugins"][0]["source"].get("path")
@@ -66,7 +66,7 @@ def main() -> int:
     expected_repository = "https://github.com/nymphar-ai/lead-scorer-plugin"
     repository_values = {
         payloads["codex_manifest"].get("repository"),
-        payloads["agent_manifest"].get("repository"),
+        payloads["portable_manifest"].get("repository"),
         payloads["claude_manifest"].get("repository"),
         payloads["claude_marketplace"]["plugins"][0].get("repository"),
     }
@@ -82,13 +82,13 @@ def main() -> int:
     mcp = payloads["mcp"].get("mcpServers", {}).get("lead-scorer", {})
     if mcp.get("type") != "http" or mcp.get("url") != "https://mcp.lead-scorer.com/mcp":
         errors.append("the plugin must use the production Lead Scorer Streamable HTTP MCP")
+
+    portable_servers = payloads["portable_mcp"].get("mcpServers", {})
+    if portable_servers != {"lead-scorer": {"type": "streamable-http", "url": mcp.get("url")}}:
+        errors.append("the portable plugin must use the same hosted Lead Scorer MCP")
     oauth = mcp.get("oauth", {})
     if oauth.get("scopes") != "leads:read offline_access":
         errors.append("the plugin must request leads:read and offline_access OAuth scopes")
-
-    agent_mcp = payloads["agent_mcp"].get("mcpServers", {}).get("lead-scorer")
-    if agent_mcp != {"type": "streamable-http", "url": mcp.get("url")}:
-        errors.append("the Agent Plugins MCP entry must use the same hosted endpoint with OAuth discovery")
 
     skill_files = sorted((PLUGIN / "skills").glob("*/SKILL.md"))
     if len(skill_files) != 32:

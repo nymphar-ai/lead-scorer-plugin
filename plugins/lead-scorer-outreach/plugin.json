@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "lead-scorer-outreach",
-  "version": "1.0.24",
-  "description": "Qualify CRM contacts against product criteria and prepare outreach drafts for review using the Lead Scorer MCP server.",
+  "version": "1.0.26",
+  "description": "Monitor posts and comments on LinkedIn, X and Reddit, draft replies, schedule approved LinkedIn posts, and track sales opportunities through closing.",
   "author": {
     "name": "Nymphar.AI",
     "url": "https://lead-scorer.com"
@@ -16,6 +16,18 @@
     "crm",
     "mcp",
     "recruiting",
-    "freelance"
-  ]
+    "freelance",
+    "market-monitoring",
+    "content-marketing",
+    "sales-pipeline"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "lead-scorer": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
 }

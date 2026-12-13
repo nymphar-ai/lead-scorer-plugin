@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "lead-scorer-outreach",
   "displayName": "Lead Scorer Outreach",
-  "version": "1.0.24",
-  "description": "Lead Scorer OAuth MCP, freelance talent sourcing, and reviewed outreach skills for Claude Code",
+  "version": "1.0.26",
+  "description": "Monitor posts and comments on LinkedIn, X and Reddit, draft replies, schedule approved LinkedIn posts, and track sales opportunities through closing.",
   "author": {
     "name": "Nymphar.AI",
     "url": "https://lead-scorer.com"
@@ -20,6 +20,9 @@
     "crm",
     "mcp",
     "recruiting",
-    "freelance"
+    "freelance",
+    "market-monitoring",
+    "content-marketing",
+    "sales-pipeline"
   ]
 }
