@@ -5,9 +5,10 @@ This universal package connects the hosted Lead Scorer MCP and installs the
 
 - Codex and ChatGPT use `.codex-plugin/plugin.json` and `.mcp.json`.
 - Claude Code uses `.claude-plugin/plugin.json` and the same `.mcp.json`.
-- Both clients authenticate in the browser through Lead Scorer OAuth. A new
-  user can sign up during that flow; no API key or card data is copied into the
-  plugin.
+- GitHub Copilot CLI uses the Agent Plugins manifests at the plugin root.
+- Codex, ChatGPT, and Claude Code authenticate in the browser through Lead Scorer
+  OAuth. A new user can sign up during that flow. The packaged configuration
+  contains the MCP endpoint and its connection settings.
 - Payments always use a hosted Stripe page. Outreach never sends without an
   explicit human approval.
 - Email campaigns inherit the signature configured on their sender account;
@@ -21,7 +22,8 @@ After installation, try asking “Which opportunities have an overdue next step?
 | :-------- | :------- | :-------- |
 | Claude manifest | `.claude-plugin/plugin.json` | Read on install |
 | Codex manifest | `.codex-plugin/plugin.json` | Read on install |
-| MCP server | `.mcp.json` | Auto-discovered at plugin root |
+| Copilot manifest | `plugin.json` | Agent Plugins 1.0 |
+| MCP server | `.mcp.json` (Claude and Codex), `mcp.json` (Copilot) | Auto-discovered at plugin root |
 | Skills | `skills/<name>/SKILL.md` | Auto-discovered at plugin root |
 
 The MCP entry is a remote Streamable HTTP server at
