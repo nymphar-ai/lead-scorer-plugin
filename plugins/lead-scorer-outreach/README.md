@@ -1,5 +1,7 @@
 # Lead Scorer Outreach plugin
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nymphar-ai-lead-scorer-plugin-4b7244bb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nymphar-ai-lead-scorer-plugin-4b7244bb)
+
 This universal package connects the hosted Lead Scorer MCP and installs the
 32 skills for market research, editorial content and prospecting. In the full connector, you can monitor posts and comments on LinkedIn, X and Reddit, prepare replies for review, schedule approved posts for automatic LinkedIn publication, and track sales opportunities from the next call through closing.
 

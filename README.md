@@ -1,5 +1,7 @@
 # Lead Scorer Outreach plugin
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nymphar-ai-lead-scorer-plugin-4b7244bb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nymphar-ai-lead-scorer-plugin-4b7244bb)
+
 The official public plugin for connecting Codex, ChatGPT and Claude Code to
 [Lead Scorer](https://lead-scorer.com).
 
