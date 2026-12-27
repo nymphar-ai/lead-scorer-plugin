@@ -3,14 +3,26 @@ name: campaign-performance-review
 description: >-
   Diagnose campaign results and fix queued drafts in Lead Scorer. Use for open/click/reply/bounce
   rates, underperforming campaigns, post-mortems, cancelling queued messages or removing
-  follow-up steps.
+  follow-up steps. Also use to create or pause short links, compare UTM campaigns, find
+  CRM contacts to follow up with, or verify branded link domains.
 ---
 
 # Campaign review and cancellation
 
 Use the authenticated `lead-scorer` MCP for CRM work; native search/browsing for public research. Save verified findings. Discover IDs through list/search tools; ask when discovery is unavailable. Never guess IDs or data; report empty results. OAuth is configured by the plugin; API keys are a manual fallback for clients without OAuth.
 
-For cancellation requests, go directly to the cancellation section. For performance reviews, identify one cause and apply one fix.
+For short URLs, UTM reports or branded domains, go directly to Tracked links. For cancellation requests, go directly to the cancellation section. For performance reviews, identify one cause and apply one fix.
+
+## Tracked links
+
+Check that the full Lead Scorer MCP server exposes the requested tools. If unavailable, explain what is missing and stop that action. These operations cost no credits. They never send or publish a message.
+
+- For a post or a group, create a shared link and omit `lead_id`. For one intended contact, discover the recipient with `list_link_contacts` using `q` and `engaged_only=false`. Resolve ambiguity before using `lead_id`. Never reuse a personal link for a group.
+- Use `create_tracked_link` with a descriptive `name`, a public HTTPS `destination` and a fresh `request_id` (8 to 80 letters, digits, underscores or hyphens). Reuse it only to retry the same creation. Never shorten secrets, unsubscribe pages or other redirects. Use `utm_source`, `utm_medium`, `utm_campaign`, `utm_content` and `utm_term` as needed, without personal data. For an A/B test, keep the same campaign and vary content. Show the returned `short_url` and final destination.
+- Find existing links with `list_tracked_links` and read one with `get_tracked_link`. Only on request, use `set_tracked_link_paused` with the chosen `link_id` and `paused`. For link and contact lists, start at page 1 and continue while `has_more` is true (maximum 100 per page).
+- Compare like periods with `get_tracked_link_dashboard` (1 to 365 UTC days, default 30). Use exact source and campaign filters. These counts include repeat redirects. Keep them separate from email click metrics below. They do not establish unique visitors, conversions or who opened a forwarded link.
+- For follow-up priorities, use `list_link_contacts` with a `product_id` from `list_products`. Each distinct personal link clicked in the last 30 UTC days adds one point up to two, with a final maximum of 10. Mandatory exclusions receive no bonus. Show qualification and priority separately.
+- Use `list_link_domains` before selecting a verified `domain_id`. Omit it for Lead Scorer. For a new subdomain, call `add_link_domain`, show both CNAME and TXT records, and wait for DNS publication before `verify_link_domain`. Missing records can suspend redirects. Before `disconnect_link_domain`, show the exact hostname and affected link count and get explicit confirmation. Only then pass `confirm=true`.
 
 ## Review performance
 1. Resolve the campaign with `list_campaigns`, then read `get_campaign` and `list_campaign_actions`: sent, clicked, replied, bounced and queued, per touch. Apply the email-click rules below. Check list quality with `get_leads_from_list`. For `event_invite` steps, use the event metrics below instead of the cold-email ladder.

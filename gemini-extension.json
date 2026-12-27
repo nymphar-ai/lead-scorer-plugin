@@ -1,6 +1,6 @@
 {
   "name": "lead-scorer-outreach",
-  "version": "1.0.26",
+  "version": "1.0.27",
   "description": "Monitor posts and comments on LinkedIn, X and Reddit, draft replies, schedule approved LinkedIn posts, and track sales opportunities through closing.",
   "mcpServers": {
     "lead-scorer": {
