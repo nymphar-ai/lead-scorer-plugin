@@ -13,7 +13,7 @@
             "source": "./plugins/lead-scorer-outreach",
             "displayName": "Lead Scorer Outreach",
             "description": "Monitor posts and comments on LinkedIn, X and Reddit, draft replies, schedule approved LinkedIn posts, and track sales opportunities through closing.",
-            "version": "1.0.26",
+            "version": "1.0.27",
             "author": {
                 "name": "Nymphar.AI",
                 "url": "https://lead-scorer.com"
